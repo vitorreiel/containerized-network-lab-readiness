@@ -1,0 +1,2 @@
+vm pares 29 ordem mantida 29 menor margem retorno 0.554 pronta 6.56
+metal pares 28 ordem mantida 28 menor margem retorno 0.553 pronta 7.419

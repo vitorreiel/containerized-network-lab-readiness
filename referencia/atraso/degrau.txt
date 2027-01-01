@@ -1,0 +1,25 @@
+clab retorno {'n': 28, 'comandos': (1.0, 1.0), 'folga_vm': 0.05, 'folga_fis': 0.05, 'dif_medida': 0.051, 'dif_min': 0.001, 'dif_max': 0.101, 'fisica_depois_no_pior_caso': 22}
+clab configuracao {'n': 28, 'comandos': (18.0, 18.0), 'folga_vm': 0.612, 'folga_fis': 0.9, 'dif_medida': 0.812, 'dif_min': -0.088, 'dif_max': 1.424, 'fisica_depois_no_pior_caso': 0}
+clab confirmacao {'n': 28, 'comandos': (8.0, 8.0), 'folga_vm': 0.283, 'folga_fis': 0.4, 'dif_medida': 0.37, 'dif_min': -0.03, 'dif_max': 0.658, 'fisica_depois_no_pior_caso': 12}
+clab pronta {'n': 28, 'comandos': (27.0, 27.0), 'folga_vm': 0.943, 'folga_fis': 1.35, 'dif_medida': 1.217, 'dif_min': -0.126, 'dif_max': 2.162, 'fisica_depois_no_pior_caso': 0}
+kne retorno {'n': 28, 'comandos': (1.0, 1.0), 'folga_vm': 0.05, 'folga_fis': 0.05, 'dif_medida': 0.152, 'dif_min': 0.102, 'dif_max': 0.202, 'fisica_depois_no_pior_caso': 22}
+kne configuracao {'n': 28, 'comandos': (18.0, 18.0), 'folga_vm': 0.9, 'folga_fis': 0.9, 'dif_medida': 0.81, 'dif_min': -0.09, 'dif_max': 1.71, 'fisica_depois_no_pior_caso': 0}
+kne confirmacao {'n': 28, 'comandos': (8.0, 7.0), 'folga_vm': 0.4, 'folga_fis': 0.35, 'dif_medida': -0.258, 'dif_min': -0.608, 'dif_max': 0.142, 'fisica_depois_no_pior_caso': 0}
+kne pronta {'n': 28, 'comandos': (27.0, 26.0), 'folga_vm': 1.35, 'folga_fis': 1.3, 'dif_medida': 0.754, 'dif_min': -0.546, 'dif_max': 2.104, 'fisica_depois_no_pior_caso': 0}
+netlab retorno {'n': 28, 'comandos': (1.0, 1.0), 'folga_vm': 0.05, 'folga_fis': 0.05, 'dif_medida': 0.114, 'dif_min': 0.064, 'dif_max': 0.164, 'fisica_depois_no_pior_caso': 28}
+netlab configuracao {'n': 28, 'comandos': (18.0, 18.0), 'folga_vm': 0.612, 'folga_fis': 0.9, 'dif_medida': 0.813, 'dif_min': -0.087, 'dif_max': 1.425, 'fisica_depois_no_pior_caso': 0}
+netlab confirmacao {'n': 28, 'comandos': (8.0, 8.0), 'folga_vm': 0.288, 'folga_fis': 0.4, 'dif_medida': 0.358, 'dif_min': -0.042, 'dif_max': 0.65, 'fisica_depois_no_pior_caso': 6}
+netlab pronta {'n': 28, 'comandos': (27.0, 27.0), 'folga_vm': 0.945, 'folga_fis': 1.35, 'dif_medida': 1.297, 'dif_min': -0.053, 'dif_max': 2.234, 'fisica_depois_no_pior_caso': 5}
+c9s retorno {'n': 28, 'comandos': (1.0, 1.0), 'folga_vm': 0.032, 'folga_fis': 0.05, 'dif_medida': 0.051, 'dif_min': 0.001, 'dif_max': 0.083, 'fisica_depois_no_pior_caso': 28}
+c9s configuracao {'n': 28, 'comandos': (34.0, 35.0), 'folga_vm': 1.682, 'folga_fis': 1.732, 'dif_medida': 1.364, 'dif_min': -0.37, 'dif_max': 3.046, 'fisica_depois_no_pior_caso': 1}
+c9s confirmacao {'n': 28, 'comandos': (7.0, 7.0), 'folga_vm': 0.35, 'folga_fis': 0.35, 'dif_medida': 0.532, 'dif_min': 0.182, 'dif_max': 0.882, 'fisica_depois_no_pior_caso': 28}
+c9s pronta {'n': 28, 'comandos': (42.0, 43.0), 'folga_vm': 2.064, 'folga_fis': 2.132, 'dif_medida': 1.936, 'dif_min': -0.208, 'dif_max': 4.0, 'fisica_depois_no_pior_caso': 7}
+degraus da configuracao ('metal', 'c9s') {'63': 389, '113': 9130, '163': 3078, '213': 7267, '263': 4250, '313': 63, '363': 5, '413': 1, '513': 1, '2713': 1, '2863': 1, '2913': 1, '3013': 2, '3063': 4, '3113': 1, '3213': 3, '3263': 3, '3313': 2, '3363': 2, '3413': 2, '3463': 2, '3513': 1, '3563': 2, '3663': 1, '3713': 1}
+degraus da configuracao ('metal', 'clab') {'63': 462, '113': 11880, '163': 146}
+degraus da configuracao ('metal', 'kne') {'113': 2058, '163': 9958, '213': 458}
+degraus da configuracao ('metal', 'netlab') {'63': 212, '113': 12156, '163': 129}
+degraus da configuracao ('vm', 'c9s') {'63': 765, '113': 8386, '163': 14323, '213': 808, '263': 135, '313': 70, '363': 22, '413': 4, '463': 1, '2663': 1, '3013': 1, '3063': 2, '3113': 2, '3163': 2, '3263': 2, '3313': 4, '3363': 3, '3463': 2, '3563': 4, '3613': 1, '3663': 4, '3713': 2}
+degraus da configuracao ('vm', 'clab') {'31': 46, '63': 11660, '113': 1177}
+degraus da configuracao ('vm', 'kne') {'63': 74, '113': 12664, '163': 6}
+degraus da configuracao ('vm', 'netlab') {'31': 34, '63': 11685, '113': 1186}
+cod 0

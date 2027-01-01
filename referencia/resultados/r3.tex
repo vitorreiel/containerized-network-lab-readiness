@@ -1,0 +1,17 @@
+\scriptsize
+\begin{tabular}{llcccc}
+\hline\hline
+\textbf{Rede} & \textbf{Ferramenta} & \shortstack{\rule{0pt}{2.2ex}\textbf{Perguntas}\\\textbf{separadas (ms)}} & \shortstack{\rule{0pt}{2.2ex}\textbf{Perguntas}\\\textbf{agrupadas (ms)}} & \shortstack{\rule{0pt}{2.2ex}\textbf{Entradas separadas,}\\\textbf{sem perguntas (ms)}} & \shortstack{\rule{0pt}{2.2ex}\textbf{Entrada agrupada,}\\\textbf{sem perguntas (ms)}} \\
+\hline
+2 roteadores & Containerlab & 1.259 (1.210 a 1.260) & 1.004 (979 a 1.004) & 384 (383 a 408) & 128 (128 a 128) \\
+ & KNE & 1.486 (1.486 a 1.486) & 1.029 (1.029 a 1.030) & 684 (684 a 685) & 228 (228 a 228) \\
+ & netlab & 1.235 (1.210 a 1.260) & 1.004 (979 a 1.005) & 383 (383 a 408) & 128 (128 a 128) \\
+ & Clabernetes & 1.762 (1.737 a 1.787) & 1.130 (1.129 a 1.130) & 960 (935 a 961) & 328 (303 a 328) \\
+\hline
+22 roteadores & Containerlab & 13.585 (13.509 a 13.702) & 10.999 (10.945 a 11.049) & 4.317 (4.273 a 4.403) & 1.440 (1.430 a 1.466) \\
+ & KNE & 16.351 (16.348 a 16.354) & 11.327 (11.325 a 11.328) & 7.534 (7.530 a 7.539) & 2.511 (2.510 a 2.513) \\
+ & netlab & 13.579 (13.481 a 13.688) & 11.023 (10.973 a 11.077) & 4.320 (4.268 a 4.393) & 1.439 (1.406 a 1.482) \\
+ & Clabernetes & 19.606 (19.551 a 19.660) & 12.431 (12.428 a 12.432) & 10.802 (10.682 a 10.843) & 3.612 (3.587 a 3.614) \\
+\hline\hline
+\end{tabular}
+\notatabela{Mediana de 29 criações, com quartis. Cada valor cobre uma passagem por todos os roteadores.}

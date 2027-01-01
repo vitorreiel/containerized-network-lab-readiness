@@ -1,0 +1,17 @@
+\footnotesize
+\begin{tabular}{llcccc}
+\hline\hline
+\textbf{Estado} & \shortstack{\rule{0pt}{2.2ex}\textbf{Sinais positivos}\\\textbf{esperados}} & \textbf{Containerlab} & \textbf{KNE} & \textbf{netlab} & \textbf{Clabernetes} \\
+\hline
+eBGP, sem defeito & sessão, rota, ping & 29/29 & 29/29 & 29/29 & 29/29 \\
+eBGP, AS incorreto & nenhum & 29/29 & 29/29 & 29/29 & 29/29 \\
+eBGP, sem anúncio de B & sessão & 29/29 & 29/29 & 29/29 & 29/29 \\
+eBGP, sem anúncio de A & sessão, rota & 29/29 & 29/29 & 29/29 & 29/29 \\
+\hline
+OSPF, sem defeito & ida, volta, ping & 29/29 & 29/29 & 29/29 & 29/29 \\
+OSPF, sem anúncio de B & volta & 29/29 & 29/29 & 29/29 & 29/29 \\
+OSPF, sem anúncio de A & ida & 29/29 & 29/29 & 29/29 & 29/29 \\
+OSPF, C sem encaminhamento & ida, volta & 29/29 & 29/29 & 29/29 & 29/29 \\
+\hline\hline
+\end{tabular}
+\notatabela{Criações com os sinais previstos sobre criações lidas. AS é o sistema autônomo, e ida e volta são as rotas nos dois sentidos.}

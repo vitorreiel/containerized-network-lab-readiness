@@ -1,0 +1,71 @@
+% figuras-lab v2: acabamento do diagrama aprovado (padroes/diagrama).
+% Uso: \documentclass[border=0pt]{standalone} \usepackage{diagramalab}
+% Traz o acadfig (objetos vetoriais prontos; MIT, ver terceiros/academic-figure).
+\ProvidesPackage{diagramalab}[2026/12/27 figuras-lab v2]
+\RequirePackage[times]{acadfig}
+\RequirePackage{textcomp}
+% ptm = Nimbus Roman, a fonte do corpo no modelo da SBC (\usepackage{times}). Outro modelo: troque aqui.
+\renewcommand{\rmdefault}{ptm}
+\renewcommand{\familydefault}{\rmdefault}
+\pdfsuppresswarningpagegroup=1
+% ---- type (8 to 10 pt, Times) and palette
+\renewcommand{\aflab}{\fontsize{9}{10}\selectfont}
+\renewcommand{\afsub}{\fontsize{8.3}{9.4}\selectfont}
+\renewcommand{\afhead}{\fontsize{9.7}{11}\selectfont\bfseries}
+\definecolor{cDef}{HTML}{1F639C}
+\definecolor{cIac}{HTML}{5B4B94}
+\definecolor{cRun}{HTML}{0F7A6C}
+\definecolor{cNet}{HTML}{39867E}
+\definecolor{cTim}{HTML}{A85B08}
+\definecolor{cAmb}{HTML}{F2A93B}
+\definecolor{ink}{HTML}{19324A}
+\definecolor{hair}{HTML}{CBD6E1}
+\colorlet{afInk}{ink}\colorlet{afLine}{ink}
+% ---- surfaces: vector shadow = three pale offset layers
+\newcommand{\shadow}[5][4pt]{% [radius]{x0}{y0}{x1}{y1}
+  \foreach \d/\o in {.095/.022,.065/.034,.035/.06}
+    \fill[ink,opacity=\o,rounded corners=#1] (#2+.015,#3-\d) rectangle (#4+.015,#5-\d);}
+\newcommand{\surface}[7][4pt]{% [radius]{x0}{y0}{x1}{y1}{fill}{edge}
+  \shadow[#1]{#2}{#3}{#4}{#5}
+  \path[fill=#6,draw=#7,line width=.6pt,rounded corners=#1] (#2,#3) rectangle (#4,#5);}
+\newcommand{\header}[6]{% {x0}{y0 of band}{x1}{y1}{colour}{title}
+  \path[fill=#5,draw=#5,line width=.6pt] (#1,#2) {[rounded corners=4pt] -- (#1,#4) -- (#3,#4)} -- (#3,#2) -- cycle;
+  \node[font=\afhead,text=white,anchor=base] at ({(#1+#3)/2},{(#2+#4)/2-.115}) {#6};}
+\newcommand{\icon}[4][]{\node[inner sep=0pt,#1] at (#2) {\includegraphics[width=#3cm]{#4}};}
+\tikzset{
+  link/.style={main flow,draw=ink,line width=1.1pt,shorten <=.5pt,shorten >=.5pt},
+  timeline mark/.style={draw=cAmb!85!cTim,line width=1pt,dash pattern=on 0pt off 2.6pt,line cap=round},
+  dev/.style={line width=.6pt,draw=white},
+  net/.style={draw=cNet,line width=.6pt},
+}
+% ---- miniaturas de topologia, centradas no switch de cima: \topoSingle[cor]{x}{y}
+\newcommand{\topoSingle}[3][cDef]{\begin{scope}[shift={(#2,#3)},line width=.6pt]
+  \foreach \i in {-2,...,2}{\draw[#1!60] (0,0)--(\i*.22,-.34);\fill[#1] (\i*.22,-.34) circle (.055);}
+  \fill[#1] (-.09,-.08) rectangle (.09,.08);\end{scope}}
+\newcommand{\topoLinear}[3][cDef]{\begin{scope}[shift={(#2,#3)},line width=.6pt]
+  \draw[#1!60] (-.44,0)--(.44,0);
+  \foreach \i in {-2,...,2}{\draw[#1!60] (\i*.22,0)--(\i*.22,-.27);\fill[#1] (\i*.22,-.27) circle (.055);
+    \fill[#1] (\i*.22-.065,-.06) rectangle +(.13,.12);}\end{scope}}
+\newcommand{\topoTree}[3][cRun]{\begin{scope}[shift={(#2,#3)},line width=.6pt]
+  \foreach \s in {-1,1}{\draw[#1!70] (0,0)--(\s*.27,-.19);
+    \foreach \h in {-1,0,1}{\draw[#1!70] (\s*.27,-.19)--(\s*.27+\h*.16,-.39);\fill[#1] (\s*.27+\h*.16,-.39) circle (.055);}
+    \fill[#1] (\s*.27-.065,-.25) rectangle +(.13,.12);}
+  \fill[#1] (-.09,-.07) rectangle (.09,.07);\end{scope}}
+% ---- papéis da rede: \netController{x}{y}, \netSwitch{x}{y}, \netHost{x}{y}; enlace na cor cLnk
+% one symbol and one colour per role; the label takes the colour of its symbol
+\definecolor{cCtl}{HTML}{B3261E}
+\definecolor{cSwi}{HTML}{1F5FA8}
+\definecolor{cHos}{HTML}{A3197F}
+\definecolor{cLnk}{HTML}{8A9BAB}
+\newcommand{\netController}[2]{% controller: rack server
+  \foreach \d in {-.115,.115}{\fill[cCtl,rounded corners=.9pt] (#1-.24,#2+\d-.095) rectangle (#1+.24,#2+\d+.095);
+    \fill[white] (#1-.15,#2+\d) circle (.03);\draw[white,line width=.6pt] (#1-.03,#2+\d)--(#1+.16,#2+\d);}}
+\newcommand{\netSwitch}[2]{% switch: box with opposite arrows
+  \fill[cSwi,rounded corners=1.2pt] (#1-.25,#2-.15) rectangle (#1+.25,#2+.15);
+  \draw[white,line width=.6pt,-{Stealth[length=2pt,width=2.2pt]}] (#1-.15,#2+.06)--(#1+.18,#2+.06);
+  \draw[white,line width=.6pt,-{Stealth[length=2pt,width=2.2pt]}] (#1+.15,#2-.06)--(#1-.18,#2-.06);}
+\newcommand{\netHost}[2]{% host: monitor
+  \fill[cHos,rounded corners=.5pt] (#1-.105,#2-.045) rectangle (#1+.105,#2+.1);
+  \fill[white] (#1-.075,#2-.018) rectangle (#1+.075,#2+.073);
+  \fill[cHos] (#1-.02,#2-.09) rectangle (#1+.02,#2-.04);\fill[cHos] (#1-.06,#2-.105) rectangle (#1+.06,#2-.08);}
+\endinput

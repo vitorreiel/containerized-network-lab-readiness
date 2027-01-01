@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Cite a versão do artefato que você usou para que a análise possa ser reproduzida."
+title: "Prontidão funcional e custo de verificação em Containerlab, KNE, netlab e Clabernetes"
+type: software
+authors:
+  - family-names: Lima
+    given-names: Vitor Reiel M.
+  - family-names: Campos
+    given-names: Guilherme
+  - family-names: Maia
+    given-names: José G. R.
+  - family-names: Albuquerque
+    given-names: Paulo D. R.
+  - family-names: Ohata
+    given-names: Elene
+repository-code: "https://github.com/vitorreiel/containerized-network-lab-readiness"
+license:
+  - CC-BY-4.0
+  - MIT

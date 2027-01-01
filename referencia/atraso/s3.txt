@@ -1,0 +1,8 @@
+par clab 29  razao entre 1.01 e 1.393 separada mais lenta no pior caso em 20
+par kne 29  razao entre 1.152 e 1.599 separada mais lenta no pior caso em 29
+par netlab 29  razao entre 0.993 e 1.366 separada mais lenta no pior caso em 9
+par c9s 29  razao entre 1.294 e 1.711 separada mais lenta no pior caso em 29
+geant clab 29  razao entre 0.994 e 1.374 separada mais lenta no pior caso em 7
+geant kne 29  razao entre 1.152 e 1.599 separada mais lenta no pior caso em 29
+geant netlab 29  razao entre 0.988 e 1.365 separada mais lenta no pior caso em 4
+geant c9s 29  razao entre 1.312 e 1.73 separada mais lenta no pior caso em 29

@@ -1,0 +1,2 @@
+metal duplas 28 medido ret/pronta/ambos [28, 28, 28] pior caso ret/pronta/ambos [28, 28, 28] menor margem s 0.553 7.419
+vm duplas 29 medido ret/pronta/ambos [29, 29, 29] pior caso ret/pronta/ambos [29, 29, 29] menor margem s 0.554 6.56

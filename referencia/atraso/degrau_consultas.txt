@@ -1,0 +1,9 @@
+par clab 29 {'separada': (1.004, 1.259, 6.0), 'agrupada': (0.904, 1.004, 2.0), 'separada_vazia': (0.192, 0.384, 6.0), 'agrupada_vazia': (0.064, 0.128, 2.0)} razao entre 1.01 e 1.393 separada mais lenta no pior caso em 20
+par kne 29 {'agrupada': (0.929, 1.029, 2.0), 'separada': (1.186, 1.486, 6.0), 'agrupada_vazia': (0.128, 0.228, 2.0), 'separada_vazia': (0.384, 0.684, 6.0)} razao entre 1.152 e 1.599 separada mais lenta no pior caso em 29
+par netlab 29 {'separada': (0.989, 1.235, 6.0), 'agrupada': (0.904, 1.004, 2.0), 'separada_vazia': (0.191, 0.383, 6.0), 'agrupada_vazia': (0.064, 0.128, 2.0)} razao entre 0.993 e 1.366 separada mais lenta no pior caso em 9
+par c9s 29 {'agrupada': (1.03, 1.13, 2.0), 'separada': (1.462, 1.762, 6.0), 'agrupada_vazia': (0.228, 0.328, 2.0), 'separada_vazia': (0.66, 0.96, 6.0)} razao entre 1.294 e 1.711 separada mais lenta no pior caso em 29
+geant clab 29 {'separada': (10.924, 13.585, 66.0), 'agrupada': (9.899, 10.999, 22.0), 'separada_vazia': (2.172, 4.317, 66.0), 'agrupada_vazia': (0.726, 1.44, 22.0)} razao entre 0.994 e 1.374 separada mais lenta no pior caso em 7
+geant kne 29 {'agrupada': (10.227, 11.327, 22.0), 'separada': (13.051, 16.351, 66.0), 'agrupada_vazia': (1.411, 2.511, 22.0), 'separada_vazia': (4.234, 7.534, 66.0)} razao entre 1.152 e 1.599 separada mais lenta no pior caso em 29
+geant netlab 29 {'separada': (10.898, 13.579, 66.0), 'agrupada': (9.923, 11.023, 22.0), 'separada_vazia': (2.172, 4.32, 66.0), 'agrupada_vazia': (0.725, 1.439, 22.0)} razao entre 0.988 e 1.365 separada mais lenta no pior caso em 4
+geant c9s 29 {'agrupada': (11.331, 12.431, 22.0), 'separada': (16.306, 19.606, 66.0), 'agrupada_vazia': (2.512, 3.612, 22.0), 'separada_vazia': (7.502, 10.802, 66.0)} razao entre 1.312 e 1.73 separada mais lenta no pior caso em 29
+cod 0
