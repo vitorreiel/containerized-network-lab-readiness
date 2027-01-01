@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Cite a versão do artefato que você usou para que a análise possa ser reproduzida."
 title: "Prontidão funcional e custo de verificação em Containerlab, KNE, netlab e Clabernetes"
 type: software
+version: "1.0.1"
 authors:
   - family-names: Lima
     given-names: Vitor Reiel M.
